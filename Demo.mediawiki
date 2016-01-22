@@ -1,0 +1,18 @@
+The demo files have been created so that you can verify that your system is properly configured to run the Project CARS Replay Enhancer, create a video to see the basic capabilities of the Project CARS Replay Enhancer, and give you some ideas for your own projects.
+
+Instructions are written for Linux. Windows and Mac users should be able to follow the steps using the GUI tools available.
+
+1. Clone the master branch of the repository. (GUI users can use the GitHub website or app.)
+ git clone https://github.com/SenorPez/project-cars-replay-enhancer.git
+
+2. Download the demo files to the repository. (GUI users can go to the web address below to download demo.tar.gz.)
+ cd project-cars-replay-enhancer/
+ wget https://dl.dropboxusercontent.com/u/20930381/demo.tar.gz
+
+3. Extract the demo files from the compressed folder. (GUI users can use 7-zip. Maintain the folder structure.)
+ tar -zxvf demo.tar.gz
+
+4. Build demo output video. (GUI users can use whatever python environment they have. Note that the Project CARS Replay Enhancer requires Python 3.4 or greater.)
+ python3 replay.py demo/demo_config.py
+
+The script creates the output video at demo/demo-output.mp4. Watch that through your favorite video program, and then get to work enhancing your own videos!
