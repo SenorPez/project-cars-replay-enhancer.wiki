@@ -1,0 +1,5 @@
+Welcome to the Project Cars Replay Enhancer wiki. Feel free to add and edit.
+
+[[Demo]]: A demo to make sure everything's working.
+
+[[Demystifying racestart]]: How to figure out the '''racestart''' parameter for your configuration file.
