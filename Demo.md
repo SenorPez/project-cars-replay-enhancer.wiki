@@ -2,11 +2,11 @@ The demo files have been provided so that you can verify your system is properly
 
 1. Download the 0.3 Release of the Project CARS Replay Enhancer.
   - Windows: Download the ZIP or TAR.GZ archive of [Release 0.3](https://github.com/SenorPez/project-cars-replay-enhancer/releases/tag/release-0.3). 
-  - Linux: `wget https://github.com/SenorPez/project-cars-replay-enhancer/archive/release-0.2.1.tar.gz`.
+  - Linux: `wget https://github.com/SenorPez/project-cars-replay-enhancer/archive/release-0.3.tar.gz`.
 
 2. Extract that archive.
   - Windows: Use a program such as [WinZip](http://www.winzip.com/win/en/index.htm) or [7-Zip](http://www.7-zip.org/) to extract that archive.
-  - Linux: `tar -zxvf release-0.2.1.tar.gz`
+  - Linux: `tar -zxvf release-0.3.tar.gz`
 
 3. Download the demo package.
   - Windows: Download the TAR.GZ archive of the [demo package](https://dl.dropboxusercontent.com/u/20930381/demo.tar.gz).
